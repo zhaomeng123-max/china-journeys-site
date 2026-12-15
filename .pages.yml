@@ -3,96 +3,152 @@ media:
   output: /assets/images
 content:
   - name: website
-    label: Website pages, destinations & contact
+    label: 网站内容、目的地与联系信息
     type: file
     path: data/site.json
     format: json
     fields:
       - name: hero
-        label: Homepage hero
+        label: 首页主视觉
         type: object
         fields:
           - name: eyebrow
-            label: Small heading
+            label: 眉题
             type: string
           - name: title
-            label: Main heading
+            label: 主标题
             type: string
           - name: description
-            label: Intro text
+            label: 介绍文案
             type: text
+          - name: image
+            label: 首页主视觉图片
+            type: image
+      - name: brandStory
+        label: 品牌介绍
+        type: object
+        fields:
+          - name: text
+            label: 公司与品牌简介
+            type: text
+          - name: points
+            label: 品牌优势
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: 优势标题
+                type: string
+              - name: description
+                label: 优势说明
+                type: text
+      - name: process
+        label: 服务流程
+        type: object
+        fields:
+          - name: title
+            label: 流程标题
+            type: string
+          - name: intro
+            label: 流程简介
+            type: text
+          - name: steps
+            label: 流程步骤
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: 步骤标题
+                type: string
+              - name: description
+                label: 步骤说明
+                type: text
       - name: pageTexts
-        label: Page headings and copy
+        label: 页面标题与文案
         type: object
         fields:
           - name: destinationsTitle
-            label: Destinations heading
+            label: 目的地版块标题
             type: string
           - name: destinationsSubtitle
-            label: Destinations intro
+            label: 目的地版块说明
             type: text
           - name: toursTitle
-            label: Tours heading
+            label: 线路版块标题
             type: string
           - name: toursSubtitle
-            label: Tours intro
+            label: 线路版块说明
             type: text
           - name: customTitle
-            label: Trip builder heading
+            label: 定制旅行页面标题
             type: string
           - name: customIntro
-            label: Trip builder intro
+            label: 定制旅行页面说明
             type: text
           - name: whyTitle
-            label: Why travel with us
+            label: 我们的优势标题
             type: string
           - name: contactTitle
-            label: Contact heading
+            label: 联系版块标题
             type: string
           - name: customRequestTitle
-            label: Custom trip request heading
+            label: 定制需求标题
             type: string
           - name: customRequestText
-            label: Custom trip request text
+            label: 定制需求说明
             type: text
       - name: trust
-        label: Trust points
+        label: 服务亮点
         type: string
         list: true
       - name: travelStyles
-        label: Travel styles
+        label: 旅行方式
         type: string
         list: true
       - name: destinations
-        label: Featured destinations
+        label: 目的地列表
         type: object
         list: true
         fields:
           - name: name
-            label: Destination
+            label: 目的地名称
             type: string
           - name: description
-            label: Short description
+            label: 目的地简介
             type: text
           - name: image
-            label: Destination photo
+            label: 目的地名称 photo
+            type: image
+      - name: featuredDestinations
+        label: 首页展示的目的地
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: 目的地名称
+            type: string
+          - name: description
+            label: 目的地介绍
+            type: text
+          - name: image
+            label: 目的地图片
             type: image
       - name: attractions
-        label: China attractions and experiences
+        label: 中国景点与体验
         type: object
         list: true
         fields:
           - name: region
-            label: Region
+            label: 地区
             type: string
           - name: name
-            label: Attraction or activity
+            label: 景点或活动
             type: string
           - name: image
-            label: Attraction photo (optional)
+            label: 景点图片（可选）
             type: image
           - name: theme
-            label: Theme
+            label: 主题
             type: select
             options:
               values:
@@ -102,79 +158,79 @@ content:
                 - Health & Wellness
                 - Study Tours
       - name: customMessage
-        label: Custom trip prompt
+        label: 定制旅行提示语
         type: text
       - name: contact
-        label: Contact details (shown publicly)
+        label: 联系信息（会公开显示）
         type: object
         fields:
           - name: email
-            label: Email
+            label: 邮箱
             type: string
           - name: wechat
-            label: WeChat ID
+            label: 微信号
             type: string
           - name: wechat_qr
-            label: WeChat QR image URL
+            label: 微信二维码
             type: image
           - name: facebook
-            label: Facebook page URL
+            label: Facebook主页链接
             type: string
           - name: whatsapp
-            label: WhatsApp link
+            label: WhatsApp链接
             type: string
   - name: tours
-    label: Tour products and itineraries
+    label: 线路产品与行程
     type: file
     path: data/tours.json
     format: json
     fields:
       - name: tours
-        label: Tours
+        label: 线路列表
         type: object
         list: true
         fields:
           - name: slug
-            label: Page ID (keep stable)
+            label: 页面编号（请勿随意更改）
             type: string
           - name: title
-            label: Tour name
+            label: 线路名称
             type: string
           - name: days
-            label: Duration
+            label: 行程天数
             type: string
           - name: route
-            label: Cities and route
+            label: 途经城市与路线
             type: string
           - name: price
-            label: Starting price (USD) or Request
+            label: 起价（美元）或询价
             type: string
           - name: intro
-            label: Detail page introduction
+            label: 详情页介绍
             type: text
           - name: summary
-            label: Tour card description
+            label: 线路卡片简介
             type: text
           - name: theme
-            label: Travel style
+            label: 旅行方式
             type: string
           - name: badge
-            label: Card badge
+            label: 卡片标签
             type: string
           - name: image
-            label: Main tour image URL
+            label: 线路主图
             type: image
           - name: included
-            label: What's included
+            label: 费用包含
             type: text
           - name: daysList
-            label: Day-by-day itinerary
+            label: 每日行程
             type: object
             list: true
             fields:
               - name: title
-                label: Day and place
+                label: 日期与地点
                 type: string
               - name: description
-                label: Daily plan
+                label: 当日安排
                 type: text
