@@ -74,6 +74,9 @@ content:
           - name: description
             label: Short description
             type: text
+          - name: image
+            label: Destination photo
+            type: image
       - name: attractions
         label: China attractions and experiences
         type: object
@@ -85,6 +88,9 @@ content:
           - name: name
             label: Attraction or activity
             type: string
+          - name: image
+            label: Attraction photo (optional)
+            type: image
           - name: theme
             label: Theme
             type: select
