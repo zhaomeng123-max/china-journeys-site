@@ -1,0 +1,528 @@
+{
+  "hero": {
+    "eyebrow": "Private journeys across China",
+    "title": "Discover China, one story at a time.",
+    "description": "From imperial capitals to quiet mountain villages, find the China that speaks to you. Thoughtfully designed trips, guided by local insight."
+  },
+  "travelStyles": [
+    "Culture & History",
+    "Nature & Adventure",
+    "Family Discovery",
+    "TCM & Wellness",
+    "Medical Check-up",
+    "Study Tours",
+    "Custom private travel"
+  ],
+  "destinations": [
+    {
+      "name": "Beijing",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Shanghai",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Xi'an",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Chengdu",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Guilin & Yangshuo",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Zhangjiajie",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Yunnan",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Chongqing",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Hangzhou",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Huangshan",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Guangzhou",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Harbin",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Tibet",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Suzhou",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Fujian",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Qinghai",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Shenzhen",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Xiamen",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Wuhan",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Changsha",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Dalian",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Qingdao",
+      "description": "Explore key sights, local culture and custom private routes."
+    },
+    {
+      "name": "Luoyang",
+      "description": "Explore key sights, local culture and custom private routes."
+    }
+  ],
+  "attractions": [
+    {
+      "region": "Beijing",
+      "name": "Great Wall at Mutianyu",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Beijing",
+      "name": "Forbidden City",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Beijing",
+      "name": "Temple of Heaven",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Beijing",
+      "name": "Summer Palace",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Beijing",
+      "name": "Tiananmen Square",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Beijing",
+      "name": "Lama Temple",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Terracotta Warriors",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Ancient City Wall",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Big Wild Goose Pagoda",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Muslim Quarter food walk",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Shanghai",
+      "name": "The Bund",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shanghai",
+      "name": "Yu Garden",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shanghai",
+      "name": "French Concession",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shanghai",
+      "name": "Shanghai Disneyland",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Chengdu",
+      "name": "Giant Panda Base",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Chengdu",
+      "name": "Leshan Giant Buddha",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Chengdu",
+      "name": "Mount Qingcheng",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Guilin & Yangshuo",
+      "name": "Li River cruise",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Guilin & Yangshuo",
+      "name": "Yangshuo countryside cycling",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Guilin & Yangshuo",
+      "name": "Longji Rice Terraces",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Zhangjiajie",
+      "name": "Zhangjiajie National Forest Park",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Zhangjiajie",
+      "name": "Tianmen Mountain & glass walkway",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Huangshan",
+      "name": "Yellow Mountain sunrise hike",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Hangzhou",
+      "name": "West Lake",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Hangzhou",
+      "name": "Longjing tea villages",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Yunnan",
+      "name": "Lijiang Old Town",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Yunnan",
+      "name": "Shangri-La & Songzanlin Monastery",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Yunnan",
+      "name": "Tiger Leaping Gorge",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Yunnan",
+      "name": "Dali & Erhai Lake",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Tibet",
+      "name": "Potala Palace, Lhasa",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Tibet",
+      "name": "Yamdrok Lake",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Fujian",
+      "name": "Fujian Tulou earthen buildings",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Suzhou",
+      "name": "Classical gardens & canals",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Guizhou",
+      "name": "Huangguoshu Waterfall",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Inner Mongolia",
+      "name": "Grassland horseback experience",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Hunan",
+      "name": "Fenghuang Ancient Town",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Gansu",
+      "name": "Mogao Caves, Dunhuang",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Qinghai",
+      "name": "Qinghai Lake",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Beijing",
+      "name": "Traditional Chinese medicine and tai chi experience",
+      "theme": "Health & Wellness"
+    },
+    {
+      "region": "Shanghai",
+      "name": "International hospital health screening (by request)",
+      "theme": "Health & Wellness"
+    },
+    {
+      "region": "Beijing",
+      "name": "University, science museum and campus study visit",
+      "theme": "Study Tours"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Archaeology and history learning experience",
+      "theme": "Study Tours"
+    },
+    {
+      "region": "Chongqing",
+      "name": "Hongya Cave and Yangtze River cableway",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Chongqing",
+      "name": "Three Gorges Museum",
+      "theme": "Study Tours"
+    },
+    {
+      "region": "Guangzhou",
+      "name": "Chen Clan Ancestral Hall",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Guangzhou",
+      "name": "Canton Tower and Pearl River",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Harbin",
+      "name": "Ice and Snow World",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Qingdao",
+      "name": "Coastal old town and Tsingtao heritage",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Nanjing",
+      "name": "Ming Xiaoling Mausoleum",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Nanjing",
+      "name": "Nanjing City Wall",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Suzhou",
+      "name": "Tongli Water Town",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Fujian",
+      "name": "Gulangyu Island, Xiamen",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Guizhou",
+      "name": "Xijiang Qianhu Miao Village",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Hainan",
+      "name": "Sanya beaches and rainforest",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Gansu",
+      "name": "Zhangye Danxia landforms",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Sichuan",
+      "name": "Jiuzhaigou National Park",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Sichuan",
+      "name": "Mount Emei",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Shanxi",
+      "name": "Pingyao Ancient City",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shandong",
+      "name": "Mount Tai",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Wuhan",
+      "name": "Yellow Crane Tower",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Wuhan",
+      "name": "East Lake scenic area",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Xiamen",
+      "name": "Gulangyu Island",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Xiamen",
+      "name": "South Putuo Temple",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shenzhen",
+      "name": "Window of the World",
+      "theme": "Family Discovery"
+    },
+    {
+      "region": "Shenzhen",
+      "name": "Dapeng Peninsula coastline",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Changsha",
+      "name": "Yuelu Academy and Orange Isle",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Dalian",
+      "name": "Binhai Road and Xinghai Square",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Qingdao",
+      "name": "Laoshan Mountain",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Luoyang",
+      "name": "Longmen Grottoes",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Luoyang",
+      "name": "Shaolin Temple, Dengfeng",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Sichuan",
+      "name": "Sanxingdui Museum",
+      "theme": "Study Tours"
+    },
+    {
+      "region": "Hubei",
+      "name": "Three Gorges Dam and Yangtze cruise",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Fujian",
+      "name": "Mount Wuyi tea and river landscape",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Jiangxi",
+      "name": "Wuyuan villages and fields",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shanxi",
+      "name": "Yungang Grottoes, Datong",
+      "theme": "Culture & History"
+    },
+    {
+      "region": "Shaanxi",
+      "name": "Mount Huashan",
+      "theme": "Nature & Adventure"
+    },
+    {
+      "region": "Henan",
+      "name": "Shaolin martial arts study experience",
+      "theme": "Study Tours"
+    },
+    {
+      "region": "Hainan",
+      "name": "Nanshan Cultural Tourism Zone",
+      "theme": "Culture & History"
+    }
+  ],
+  "contact": {
+    "email": "",
+    "wechat": "",
+    "wechat_qr": "",
+    "facebook": "",
+    "whatsapp": ""
+  },
+  "customMessage": "If the itineraries above do not suit you, tell us about a lesser-known place or special interest. We can design a private journey around it.",
+  "pageTexts": {
+    "destinationsTitle": "Explore China",
+    "destinationsSubtitle": "Every region has its own rhythm, flavor and story.",
+    "toursTitle": "Find your China tour",
+    "toursSubtitle": "Filter by length, destination and travel style, then open a route for the full day-by-day plan.",
+    "customTitle": "Build a China journey that feels like yours.",
+    "customIntro": "Select the places, learning experiences and wellness options that matter to you. We can combine them into one private route.",
+    "whyTitle": "Made with local knowledge. Remembered for a lifetime.",
+    "contactTitle": "Let’s plan it together.",
+    "customRequestTitle": "Looking for something beyond the usual?",
+    "customRequestText": "If the itineraries above do not suit you, tell us about a lesser-known place or special interest. We can design a private journey around it."
+  },
+  "trust": [
+    "Private, flexible itineraries",
+    "Local destination specialists",
+    "Custom routes across China",
+    "English-language trip support"
+  ]
+}
