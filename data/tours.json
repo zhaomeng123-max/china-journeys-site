@@ -1,0 +1,211 @@
+{
+  "tours": [
+    {
+      "title": "China's Golden Triangle",
+      "days": "8 days / 7 nights",
+      "route": "Beijing – Xi'an – Shanghai",
+      "price": "1,689",
+      "intro": "A first-time China route connecting imperial Beijing, the Terracotta Army in Xi'an and Shanghai's historic waterfront.",
+      "tag": "Classic China",
+      "daysList": [
+        {
+          "title": "Arrive in Beijing",
+          "description": "Meet your private driver at the airport, transfer to the hotel and settle in. Evening at leisure or an optional welcome dinner."
+        },
+        {
+          "title": "Beijing · Imperial city",
+          "description": "Visit Tiananmen Square and the Forbidden City with a local guide. Continue to Jingshan Park for a panoramic view over the palace rooftops."
+        },
+        {
+          "title": "Beijing · Great Wall",
+          "description": "Travel to the Mutianyu section of the Great Wall. Walk the restored ramparts and enjoy mountain scenery; return to the city in the afternoon."
+        },
+        {
+          "title": "Beijing · Temple of Heaven",
+          "description": "Explore the Temple of Heaven and its park, then visit a traditional hutong neighborhood. Afternoon free for shopping or optional activities."
+        },
+        {
+          "title": "Beijing → Xi'an",
+          "description": "Take a high-speed train to Xi'an. After check-in, stroll the Muslim Quarter and sample local street food with your guide."
+        },
+        {
+          "title": "Xi'an · Terracotta Warriors",
+          "description": "Visit the Terracotta Army museum and its excavation pits. Return to town to see the Ancient City Wall; optional sunset cycle on the wall."
+        },
+        {
+          "title": "Xi'an → Shanghai",
+          "description": "Fly to Shanghai. Check in and take an evening walk along the Bund to see the illuminated skyline."
+        },
+        {
+          "title": "Shanghai · Old & new",
+          "description": "Visit Yu Garden and the old city, then explore the French Concession or Shanghai Museum. Private airport transfer for your departure (flight time permitting)."
+        }
+      ],
+      "summary": "An eight-day first visit connecting Beijing, Xi’an and Shanghai: Great Wall, Terracotta Warriors and the Bund.",
+      "theme": "Culture & History",
+      "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Classic China",
+      "slug": "golden-triangle"
+    },
+    {
+      "title": "Ancient Capitals & Pandas",
+      "days": "10 days / 9 nights",
+      "route": "Beijing – Xi'an – Chengdu",
+      "price": "2,140",
+      "intro": "Pair China's imperial landmarks with the panda conservation center and relaxed teahouse culture of Chengdu.",
+      "tag": "Culture & Heritage",
+      "daysList": [
+        {
+          "title": "Arrive in Beijing",
+          "description": "Airport pickup and hotel check-in. Welcome briefing."
+        },
+        {
+          "title": "Beijing",
+          "description": "Tiananmen Square, Forbidden City and Jingshan Park."
+        },
+        {
+          "title": "Beijing",
+          "description": "Great Wall at Mutianyu; return via a countryside lunch."
+        },
+        {
+          "title": "Beijing",
+          "description": "Temple of Heaven, hutong walk and local market."
+        },
+        {
+          "title": "Beijing → Xi'an",
+          "description": "High-speed train; evening food walk in the Muslim Quarter."
+        },
+        {
+          "title": "Xi'an",
+          "description": "Terracotta Warriors museum and Qin history interpretation."
+        },
+        {
+          "title": "Xi'an",
+          "description": "Ancient City Wall, Big Wild Goose Pagoda and free time."
+        },
+        {
+          "title": "Xi'an → Chengdu",
+          "description": "Flight to Chengdu; relaxed evening at a local teahouse."
+        },
+        {
+          "title": "Chengdu",
+          "description": "Visit the Giant Panda Base in the morning, then People's Park and a Sichuan cuisine experience."
+        },
+        {
+          "title": "Depart Chengdu",
+          "description": "Private transfer to the airport after breakfast."
+        }
+      ],
+      "summary": "Imperial Beijing and Xi’an history, followed by Chengdu pandas and teahouse culture.",
+      "theme": "Family Discovery",
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Culture & Heritage",
+      "slug": "capitals-pandas"
+    },
+    {
+      "title": "Rivers, Karsts & City Lights",
+      "days": "12 days / 11 nights",
+      "route": "Shanghai – Guilin – Yangshuo",
+      "price": "2,390",
+      "intro": "Blend Shanghai's city energy with the Li River, limestone peaks and quiet countryside of Guangxi.",
+      "tag": "Scenic Escape",
+      "daysList": [
+        {
+          "title": "Arrive in Shanghai",
+          "description": "Airport pickup and check-in."
+        },
+        {
+          "title": "Shanghai",
+          "description": "The Bund, Yu Garden and old city lanes."
+        },
+        {
+          "title": "Shanghai",
+          "description": "French Concession walk and free time."
+        },
+        {
+          "title": "Shanghai → Guilin",
+          "description": "Fly to Guilin; visit Reed Flute Cave or enjoy a riverside stroll."
+        },
+        {
+          "title": "Guilin",
+          "description": "Explore Elephant Trunk Hill and local food market."
+        },
+        {
+          "title": "Guilin → Yangshuo",
+          "description": "Li River cruise through karst scenery; transfer to Yangshuo."
+        },
+        {
+          "title": "Yangshuo",
+          "description": "Countryside cycling or a relaxed village walk."
+        },
+        {
+          "title": "Yangshuo",
+          "description": "Choose a cooking class, bamboo rafting or a free day."
+        },
+        {
+          "title": "Yangshuo → Guilin",
+          "description": "Return to Guilin with an optional countryside stop."
+        },
+        {
+          "title": "Guilin → Shanghai",
+          "description": "Fly back to Shanghai; evening at leisure."
+        },
+        {
+          "title": "Shanghai",
+          "description": "Flexible day for museums, shopping or a water-town excursion."
+        },
+        {
+          "title": "Depart Shanghai",
+          "description": "Private airport transfer."
+        }
+      ],
+      "summary": "Shanghai city life paired with the Li River, limestone peaks and Yangshuo countryside.",
+      "theme": "Nature & Adventure",
+      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Scenic Escape",
+      "slug": "rivers-karsts"
+    },
+    {
+      "title": "Traditional Chinese Medicine & Wellness",
+      "days": "5 days / 4 nights",
+      "route": "Beijing or Chengdu",
+      "price": "Request",
+      "intro": "A cultural wellness route with optional appointment coordination at a qualified provider.",
+      "tag": "TCM & Wellness",
+      "daysList": [],
+      "summary": "A cultural wellness route with optional appointment coordination at a qualified provider.",
+      "theme": "TCM & Wellness",
+      "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Special interest",
+      "slug": "tcm-wellness"
+    },
+    {
+      "title": "Western Medical Check-up",
+      "days": "5 days / 4 nights",
+      "route": "Shanghai, Beijing or Guangzhou",
+      "price": "Request",
+      "intro": "Request an international-patient screening at a licensed hospital, with interpretation and transfers planned around provider availability.",
+      "tag": "Medical Check-up",
+      "daysList": [],
+      "summary": "Request an international-patient screening at a licensed hospital, with interpretation and transfers planned around provider availability.",
+      "theme": "Medical Check-up",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Special interest",
+      "slug": "medical-checkup"
+    },
+    {
+      "title": "China Study Tour",
+      "days": "7 days / 6 nights",
+      "route": "Beijing – Xi’an – Shanghai",
+      "price": "Request",
+      "intro": "A learning route combining heritage, museums, universities and technology visits for your group.",
+      "tag": "Study Tours",
+      "daysList": [],
+      "summary": "A learning route combining heritage, museums, universities and technology visits for your group.",
+      "theme": "Study Tours",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80",
+      "badge": "Special interest",
+      "slug": "study-china"
+    }
+  ]
+}
