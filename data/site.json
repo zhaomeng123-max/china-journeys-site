@@ -1,34 +1,34 @@
 {
   "hero": {
-    "eyebrow": "Private journeys across China",
-    "title": "Discover China, one story at a time.",
-    "description": "From imperial capitals to quiet mountain villages, find the China that speaks to you. Thoughtfully designed trips, guided by local insight."
+    "eyebrow": "XI’AN OVERSEAS · ZERO SHOW YOUTH JOURNEYS",
+    "title": "Xi’an is where your China story begins.",
+    "description": "Study the stories of an ancient capital, travel with local insight, and discover thoughtful wellness experiences. Designed in Xi’an for curious young travelers, schools and international guests.",
+    "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=1200&q=85"
   },
   "travelStyles": [
-    "Culture & History",
-    "Nature & Adventure",
-    "Family Discovery",
-    "TCM & Wellness",
-    "Health & Wellness",
-    "Medical Check-up",
     "Study Tours",
+    "Culture & History",
+    "TCM & Wellness",
+    "Medical Check-up",
+    "Family Discovery",
+    "Nature & Adventure",
     "Custom private travel"
   ],
   "destinations": [
     {
+      "name": "Xi'an",
+      "description": "Terracotta Warriors, ancient city walls and living Tang culture.",
+      "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=85"
+    },
+    {
       "name": "Beijing",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
+      "description": "Imperial landmarks, hutong life and the Great Wall.",
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Shanghai",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
-    },
-    {
-      "name": "Xi'an",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
+      "description": "Historic lanes, contemporary culture and city energy.",
+      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Chengdu",
@@ -42,8 +42,8 @@
     },
     {
       "name": "Zhangjiajie",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
+      "description": "Mountain trails, sandstone pillars and dramatic scenery.",
+      "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Yunnan",
@@ -52,8 +52,8 @@
     },
     {
       "name": "Chongqing",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=80"
+      "description": "Riverside viewpoints, layered streets and regional food.",
+      "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Hangzhou",
@@ -72,8 +72,8 @@
     },
     {
       "name": "Harbin",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=80"
+      "description": "Winter architecture, northern flavors and seasonal events.",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Tibet",
@@ -117,8 +117,8 @@
     },
     {
       "name": "Dalian",
-      "description": "Explore key sights, local culture and custom private routes.",
-      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
+      "description": "Coastal walks, historic quarters and sea views.",
+      "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Qingdao",
@@ -610,21 +610,92 @@
   },
   "customMessage": "If the itineraries above do not suit you, tell us about a lesser-known place or special interest. We can design a private journey around it.",
   "pageTexts": {
-    "destinationsTitle": "Explore China",
-    "destinationsSubtitle": "Every region has its own rhythm, flavor and story.",
-    "toursTitle": "Find your China tour",
-    "toursSubtitle": "Filter by length, destination and travel style, then open a route for the full day-by-day plan.",
-    "customTitle": "Build a China journey that feels like yours.",
-    "customIntro": "Select the places, learning experiences and wellness options that matter to you. We can combine them into one private route.",
-    "whyTitle": "Made with local knowledge. Remembered for a lifetime.",
-    "contactTitle": "Let’s plan it together.",
-    "customRequestTitle": "Looking for something beyond the usual?",
-    "customRequestText": "If the itineraries above do not suit you, tell us about a lesser-known place or special interest. We can design a private journey around it."
+    "destinationsTitle": "Xi’an first. China at your pace.",
+    "destinationsSubtitle": "Start in our home city, then connect Xi’an with the places your group most wants to see.",
+    "toursTitle": "Four ways to experience Xi’an",
+    "toursSubtitle": "Begin with learning and discovery, then explore cultural wellness and medical check-up coordination.",
+    "customTitle": "Build a China journey around your group.",
+    "customIntro": "Choose places, learning themes and travel services. Our Xi’an team can shape them into one coherent route.",
+    "whyTitle": "Local roots. Thoughtful journeys.",
+    "contactTitle": "Tell us what your group wants to discover.",
+    "customRequestTitle": "A different idea in mind?",
+    "customRequestText": "Share a special interest, a lesser-known place or a learning goal. We will help you explore a route that fits."
   },
   "trust": [
-    "Private, flexible itineraries",
-    "Local destination specialists",
-    "Custom routes across China",
-    "English-language trip support"
-  ]
+    "Xi’an-based travel team since 1989",
+    "Study travel designed around your group",
+    "Local ground services, guides and transport",
+    "English-language planning support"
+  ],
+  "featuredDestinations": [
+    {
+      "name": "Beijing",
+      "description": "Imperial landmarks, hutong life and the Great Wall.",
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "name": "Shanghai",
+      "description": "Historic lanes, contemporary culture and city energy.",
+      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "name": "Zhangjiajie",
+      "description": "Mountain trails, sandstone pillars and dramatic scenery.",
+      "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "name": "Chongqing",
+      "description": "Riverside viewpoints, layered streets and regional food.",
+      "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "name": "Harbin",
+      "description": "Winter architecture, northern flavors and seasonal events.",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "name": "Dalian",
+      "description": "Coastal walks, historic quarters and sea views.",
+      "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
+    }
+  ],
+  "brandStory": {
+    "text": "零秀少年游 is the youth journey brand of Xi’an Overseas Travel Agency. Founded in 1989, the company brings together international study tours, medical travel coordination and inbound ground services, with Xi’an as the place we know best.",
+    "points": [
+      {
+        "title": "Learning with purpose",
+        "description": "Course ideas, field visits and reflection activities shaped around the group."
+      },
+      {
+        "title": "Xi’an on the ground",
+        "description": "Local guides, transport and destination coordination from one team."
+      },
+      {
+        "title": "Culture and wellbeing",
+        "description": "Thoughtful TCM culture and wellness experiences, with appointments arranged only by request."
+      },
+      {
+        "title": "International guest care",
+        "description": "Planning support for overseas schools, families and travel partners."
+      }
+    ]
+  },
+  "process": {
+    "title": "A clear path for every group",
+    "intro": "We start with your goals, then shape a practical route with details confirmed before travel.",
+    "steps": [
+      {
+        "title": "Share your group’s goals",
+        "description": "Tell us who is travelling, what they want to learn or experience, preferred dates and a budget range."
+      },
+      {
+        "title": "Shape the route together",
+        "description": "We prepare a tailored itinerary and transparent quote, then adjust the details with your feedback."
+      },
+      {
+        "title": "Travel with local support",
+        "description": "After confirmation, our team coordinates the agreed guides, transport, accommodation and visits."
+      }
+    ]
+  }
 }
