@@ -1,0 +1,174 @@
+media:
+  input: assets/images
+  output: /assets/images
+content:
+  - name: website
+    label: Website pages, destinations & contact
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: hero
+        label: Homepage hero
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Main heading
+            type: string
+          - name: description
+            label: Intro text
+            type: text
+      - name: pageTexts
+        label: Page headings and copy
+        type: object
+        fields:
+          - name: destinationsTitle
+            label: Destinations heading
+            type: string
+          - name: destinationsSubtitle
+            label: Destinations intro
+            type: text
+          - name: toursTitle
+            label: Tours heading
+            type: string
+          - name: toursSubtitle
+            label: Tours intro
+            type: text
+          - name: customTitle
+            label: Trip builder heading
+            type: string
+          - name: customIntro
+            label: Trip builder intro
+            type: text
+          - name: whyTitle
+            label: Why travel with us
+            type: string
+          - name: contactTitle
+            label: Contact heading
+            type: string
+          - name: customRequestTitle
+            label: Custom trip request heading
+            type: string
+          - name: customRequestText
+            label: Custom trip request text
+            type: text
+      - name: trust
+        label: Trust points
+        type: string
+        list: true
+      - name: travelStyles
+        label: Travel styles
+        type: string
+        list: true
+      - name: destinations
+        label: Featured destinations
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Destination
+            type: string
+          - name: description
+            label: Short description
+            type: text
+      - name: attractions
+        label: China attractions and experiences
+        type: object
+        list: true
+        fields:
+          - name: region
+            label: Region
+            type: string
+          - name: name
+            label: Attraction or activity
+            type: string
+          - name: theme
+            label: Theme
+            type: select
+            options:
+              values:
+                - Culture & History
+                - Nature & Adventure
+                - Family Discovery
+                - Health & Wellness
+                - Study Tours
+      - name: customMessage
+        label: Custom trip prompt
+        type: text
+      - name: contact
+        label: Contact details (shown publicly)
+        type: object
+        fields:
+          - name: email
+            label: Email
+            type: string
+          - name: wechat
+            label: WeChat ID
+            type: string
+          - name: wechat_qr
+            label: WeChat QR image URL
+            type: image
+          - name: facebook
+            label: Facebook page URL
+            type: string
+          - name: whatsapp
+            label: WhatsApp link
+            type: string
+  - name: tours
+    label: Tour products and itineraries
+    type: file
+    path: data/tours.json
+    format: json
+    fields:
+      - name: tours
+        label: Tours
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Page ID (keep stable)
+            type: string
+          - name: title
+            label: Tour name
+            type: string
+          - name: days
+            label: Duration
+            type: string
+          - name: route
+            label: Cities and route
+            type: string
+          - name: price
+            label: Starting price (USD) or Request
+            type: string
+          - name: intro
+            label: Detail page introduction
+            type: text
+          - name: summary
+            label: Tour card description
+            type: text
+          - name: theme
+            label: Travel style
+            type: string
+          - name: badge
+            label: Card badge
+            type: string
+          - name: image
+            label: Main tour image URL
+            type: image
+          - name: included
+            label: What's included
+            type: text
+          - name: daysList
+            label: Day-by-day itinerary
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Day and place
+                type: string
+              - name: description
+                label: Daily plan
+                type: text
