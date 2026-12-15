@@ -97,10 +97,6 @@ content:
           - name: customRequestText
             label: 定制需求说明
             type: text
-      - name: trust
-        label: 服务亮点
-        type: string
-        list: true
       - name: travelStyles
         label: 旅行方式
         type: string
@@ -115,20 +111,6 @@ content:
             type: string
           - name: description
             label: 目的地简介
-            type: text
-          - name: image
-            label: 目的地名称 photo
-            type: image
-      - name: featuredDestinations
-        label: 首页展示的目的地
-        type: object
-        list: true
-        fields:
-          - name: name
-            label: 目的地名称
-            type: string
-          - name: description
-            label: 目的地介绍
             type: text
           - name: image
             label: 目的地图片
