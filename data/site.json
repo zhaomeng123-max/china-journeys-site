@@ -361,15 +361,15 @@
       "image": ""
     },
     {
-      "region": "Beijing",
+      "region": "Xi'an",
       "name": "Traditional Chinese medicine and tai chi experience",
-      "theme": "Health & Wellness",
+      "theme": "TCM & Wellness",
       "image": ""
     },
     {
-      "region": "Shanghai",
+      "region": "Xi'an",
       "name": "International hospital health screening (by request)",
-      "theme": "Health & Wellness",
+      "theme": "Medical Check-up",
       "image": ""
     },
     {
@@ -599,6 +599,24 @@
       "name": "Nanshan Cultural Tourism Zone",
       "theme": "Culture & History",
       "image": ""
+    },
+    {
+      "region": "Xi'an",
+      "name": "TCM culture and qualified-provider appointment enquiry",
+      "theme": "TCM & Wellness",
+      "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "region": "Xi'an",
+      "name": "International hospital check-up enquiry and coordination",
+      "theme": "Medical Check-up",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "region": "Xi'an",
+      "name": "Campus exchange or science visit (by request)",
+      "theme": "Study Tours",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
     }
   ],
   "contact": {
