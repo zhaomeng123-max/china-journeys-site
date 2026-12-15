@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eyebrow": "XI’AN OVERSEAS · ZERO SHOW YOUTH JOURNEYS",
-    "title": "Xi’an is where your China story begins.",
-    "description": "Study the stories of an ancient capital, travel with local insight, and discover thoughtful wellness experiences. Designed in Xi’an for curious young travelers, schools and international guests.",
+    "eyebrow": "XI’AN OVERSEAS · LINGXIU YOUTH JOURNEYS",
+    "title": "Discover China, one story at a time.",
+    "description": "Study Xi’an’s stories, travel with local insight, and discover a China that feels personal. Thoughtfully designed journeys for young travelers, schools and international guests.",
     "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=1200&q=85"
   },
   "travelStyles": [
@@ -634,15 +634,15 @@
     "toursSubtitle": "Begin with learning and discovery, then explore cultural wellness and medical check-up coordination.",
     "customTitle": "Build a China journey around your group.",
     "customIntro": "Choose places, learning themes and travel services. Our Xi’an team can shape them into one coherent route.",
-    "whyTitle": "Local roots. Thoughtful journeys.",
+    "whyTitle": "Travel with Xi’an roots. Discover with open eyes.",
     "contactTitle": "Tell us what your group wants to discover.",
     "customRequestTitle": "A different idea in mind?",
     "customRequestText": "Share a special interest, a lesser-known place or a learning goal. We will help you explore a route that fits."
   },
   "trust": [
     "Since 1989 — Xi’an travel experience",
-    "Learning by doing — Group-specific study journeys",
-    "One local team — Guides, transport and ground support",
+    "Study tours — Learning shaped around your group",
+    "One local team — Guides, transport and ground coordination",
     "Made for your group — Schools, families and international guests"
   ],
   "featuredDestinations": [
@@ -678,23 +678,23 @@
     }
   ],
   "brandStory": {
-    "text": "零秀少年游 is the youth journey brand of Xi’an Overseas Travel Agency. Founded in 1989, the company brings together international study tours, medical travel coordination and inbound ground services, with Xi’an as the place we know best.",
+    "text": "Xi’an Overseas Travel Co., Ltd. was established in 1989 as part of Xi’an Tourism Group. Its Lingxiu Youth Journey Thematic Tourism Division was founded in 2021, focusing on international study tours for young people, inbound medical travel coordination and themed group travel in China. “Lingxiu” draws on the Chinese idiom 钟灵毓秀: a land graced by nature and nurtured with talent.",
     "points": [
       {
-        "title": "Learning with purpose",
-        "description": "Course ideas, field visits and reflection activities shaped around the group."
+        "title": "International study tours",
+        "description": "Learning journeys shaped around a group’s subject, age and goals."
       },
       {
-        "title": "Xi’an on the ground",
-        "description": "Local guides, transport and destination coordination from one team."
+        "title": "Xi’an inbound ground services",
+        "description": "Local route planning, guide, transport, hotel and interpretation coordination."
       },
       {
-        "title": "Culture and wellbeing",
-        "description": "Thoughtful TCM culture and wellness experiences, with appointments arranged only by request."
+        "title": "Medical travel coordination",
+        "description": "Support for check-up and TCM culture enquiries, with services confirmed by the provider."
       },
       {
-        "title": "International guest care",
-        "description": "Planning support for overseas schools, families and travel partners."
+        "title": "Travel with local roots",
+        "description": "A Xi’an travel team with decades of experience welcoming groups to China."
       }
     ]
   },
