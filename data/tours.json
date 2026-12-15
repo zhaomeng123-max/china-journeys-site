@@ -172,7 +172,28 @@
       "price": "Request",
       "intro": "A cultural wellness route with optional appointment coordination at a qualified provider.",
       "tag": "TCM & Wellness",
-      "daysList": [],
+      "daysList": [
+        {
+          "title": "Arrival and orientation",
+          "description": "Airport transfer, hotel check-in and an overview of the trip."
+        },
+        {
+          "title": "Chinese medicine heritage",
+          "description": "Visit a Chinese medicine museum or cultural center with an English-speaking guide."
+        },
+        {
+          "title": "Optional provider appointment",
+          "description": "An appointment request may be coordinated with a qualified provider, subject to availability and suitability. The provider decides any consultation or care."
+        },
+        {
+          "title": "Wellness and local culture",
+          "description": "Choose a tai chi session, tea culture visit or gentle city experience."
+        },
+        {
+          "title": "Departure",
+          "description": "Airport transfer. Any clinical service is arranged and priced only after the provider confirms it."
+        }
+      ],
       "summary": "A cultural wellness route with optional appointment coordination at a qualified provider.",
       "theme": "TCM & Wellness",
       "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=80",
@@ -186,7 +207,28 @@
       "price": "Request",
       "intro": "Request an international-patient screening at a licensed hospital, with interpretation and transfers planned around provider availability.",
       "tag": "Medical Check-up",
-      "daysList": [],
+      "daysList": [
+        {
+          "title": "Arrival",
+          "description": "Airport pickup, hotel check-in and time to rest."
+        },
+        {
+          "title": "Hospital coordination",
+          "description": "Review the hospital’s confirmed appointment, preparation instructions, eligibility and interpreter arrangements."
+        },
+        {
+          "title": "Health screening appointment",
+          "description": "Attend the appointment. The licensed hospital confirms and provides all tests and clinical decisions."
+        },
+        {
+          "title": "Results and follow-up",
+          "description": "Use the results delivery process specified by the hospital; optional transfer to a follow-up visit."
+        },
+        {
+          "title": "Departure",
+          "description": "Private airport transfer. Screening is not medical advice or emergency care."
+        }
+      ],
       "summary": "Request an international-patient screening at a licensed hospital, with interpretation and transfers planned around provider availability.",
       "theme": "Medical Check-up",
       "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80",
@@ -200,7 +242,36 @@
       "price": "Request",
       "intro": "A learning route combining heritage, museums, universities and technology visits for your group.",
       "tag": "Study Tours",
-      "daysList": [],
+      "daysList": [
+        {
+          "title": "Arrive in Beijing",
+          "description": "Meet the group coordinator, settle in and review the learning plan."
+        },
+        {
+          "title": "Imperial history",
+          "description": "Guided learning visit to the Forbidden City and a related museum or workshop."
+        },
+        {
+          "title": "Modern China",
+          "description": "Choose a science, technology or university visit, subject to institutional availability."
+        },
+        {
+          "title": "Beijing to Xi’an",
+          "description": "High-speed train and a guided orientation in Xi’an’s historic center."
+        },
+        {
+          "title": "Archaeology",
+          "description": "Terracotta Warriors museum visit with learning materials matched to the group."
+        },
+        {
+          "title": "Xi’an to Shanghai",
+          "description": "Fly to Shanghai and visit a city planning or innovation exhibition."
+        },
+        {
+          "title": "Reflection and departure",
+          "description": "Group reflection session, optional final visit and airport transfer."
+        }
+      ],
       "summary": "A learning route combining heritage, museums, universities and technology visits for your group.",
       "theme": "Study Tours",
       "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80",
