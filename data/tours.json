@@ -1,6 +1,146 @@
 {
   "tours": [
     {
+      "title": "Xi’an Youth Study Journey",
+      "days": "6 days / 5 nights",
+      "route": "Xi’an · History · Culture · Campus exchange",
+      "price": "Request",
+      "intro": "A guided learning journey for overseas students, built around Xi’an’s ancient capital heritage, hands-on activities and cultural exchange. The route and age-appropriate learning tasks can be tailored for each school or group.",
+      "summary": "Learn beyond the classroom through archaeology, city heritage, local culture and group reflection.",
+      "theme": "Study Tours",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1100&q=85",
+      "badge": "Learning in Xi’an",
+      "slug": "xian-youth-study",
+      "included": "A customized learning plan, local tour coordination, guide and transport arrangements are quoted against group size, dates and confirmed visits. University or school exchanges require advance confirmation.",
+      "daysList": [
+        {
+          "title": "Arrival and learning orientation",
+          "description": "Meet the local coordinator, check in and introduce the group’s learning themes, safety guidance and route."
+        },
+        {
+          "title": "Xi’an through the city wall",
+          "description": "Explore the Ancient City Wall and historic center. Use a guided observation task to connect the city’s layout with its past."
+        },
+        {
+          "title": "The Terracotta Army and Qin history",
+          "description": "Visit the Terracotta Warriors Museum with an age-appropriate history focus and a group reflection activity. Site entry is subject to ticket availability."
+        },
+        {
+          "title": "Tang culture and living heritage",
+          "description": "Explore the Big Wild Goose Pagoda area and discover Tang-era culture through local stories, crafts or food experiences selected for the group."
+        },
+        {
+          "title": "Campus or science exchange",
+          "description": "Optional campus, museum or science visit can be requested. Host institution, program and availability are confirmed before booking."
+        },
+        {
+          "title": "Learning showcase and departure",
+          "description": "Share observations from the journey, collect learning reflections and transfer to the station or airport."
+        }
+      ]
+    },
+    {
+      "title": "Xi’an Heritage & City Discovery",
+      "days": "4 days / 3 nights",
+      "route": "Xi’an · Terracotta Warriors · Ancient City",
+      "price": "Request",
+      "intro": "A private Xi’an visit linking the Terracotta Warriors with the old city, Tang heritage and local food. Choose a relaxed pace or add a learning focus for families and student groups.",
+      "summary": "See Xi’an’s essential historic sites with time for local neighborhoods, food and a flexible pace.",
+      "theme": "Culture & History",
+      "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=1100&q=85",
+      "badge": "Xi’an city journey",
+      "slug": "xian-heritage-discovery",
+      "included": "Final inclusions and starting price depend on travel dates, group size, hotel category, transport and selected visits. Tickets and guide arrangements are confirmed in the quote.",
+      "daysList": [
+        {
+          "title": "Arrive in Xi’an",
+          "description": "Airport or station pickup, hotel check-in and an easy orientation walk near the accommodation."
+        },
+        {
+          "title": "Terracotta Warriors",
+          "description": "Visit the Terracotta Warriors Museum with a local guide, then return to the city for a relaxed evening."
+        },
+        {
+          "title": "The old city and Tang heritage",
+          "description": "Explore the Ancient City Wall and Big Wild Goose Pagoda area. Add a local food walk or a cultural performance if available."
+        },
+        {
+          "title": "Choose your final experience",
+          "description": "Select a museum, market, craft experience or free time before your departure transfer."
+        }
+      ]
+    },
+    {
+      "title": "Xi’an Traditional Chinese Medicine & Wellness",
+      "days": "5 days / 4 nights",
+      "route": "Xi’an · TCM culture · Wellness experiences",
+      "price": "Request",
+      "intro": "Discover the history and everyday culture of Traditional Chinese Medicine in Xi’an, with optional appointment coordination through a confirmed qualified provider. This is a travel and coordination service, not a promise of treatment or a medical outcome.",
+      "summary": "Pair Xi’an’s heritage with TCM culture and optional provider appointments confirmed for your dates.",
+      "theme": "TCM & Wellness",
+      "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1100&q=85",
+      "badge": "Wellness in Xi’an",
+      "slug": "xian-tcm-wellness",
+      "included": "Any clinical consultation, provider, interpreter and fee must be confirmed individually before booking. Travel services can be quoted separately.",
+      "daysList": [
+        {
+          "title": "Arrival and preferences",
+          "description": "Transfer to your hotel and discuss the trip pace, accessibility needs and any appointment requests."
+        },
+        {
+          "title": "Xi’an heritage and wellbeing",
+          "description": "Enjoy a gentle city visit and an introduction to local food culture and traditional approaches to wellbeing."
+        },
+        {
+          "title": "TCM culture experience",
+          "description": "Visit a museum, cultural center or educational activity focused on the history of Chinese medicine, subject to opening schedules."
+        },
+        {
+          "title": "Optional provider appointment",
+          "description": "If requested, we can seek an appointment with a qualified provider. The provider determines suitability, services, instructions and fees."
+        },
+        {
+          "title": "Flexible departure",
+          "description": "Enjoy a relaxed morning or a final local visit before the departure transfer."
+        }
+      ]
+    },
+    {
+      "title": "Xi’an Western Medical Check-up Coordination",
+      "days": "5 days / 4 nights",
+      "route": "Xi’an · Hospital appointment · City stay",
+      "price": "Request",
+      "intro": "For international guests seeking a check-up in Xi’an, our team can help coordinate an enquiry, interpretation and local transport around a confirmed hospital schedule. The hospital confirms available tests, eligibility, preparation and fees.",
+      "summary": "Plan a Xi’an stay around a requested hospital check-up, with details confirmed before travel.",
+      "theme": "Medical Check-up",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=85",
+      "badge": "Health visit in Xi’an",
+      "slug": "xian-medical-checkup",
+      "included": "Medical services are provided and priced by the selected licensed provider. No tests, diagnosis or treatment are guaranteed by the travel organizer; final arrangements require provider confirmation.",
+      "daysList": [
+        {
+          "title": "Arrival and rest",
+          "description": "Airport pickup, hotel check-in and time to recover from travel."
+        },
+        {
+          "title": "Appointment preparation",
+          "description": "Review the confirmed appointment, provider preparation instructions, interpreter arrangements and transport plan."
+        },
+        {
+          "title": "Check-up appointment",
+          "description": "Attend the appointment with the hospital. Tests and clinical decisions are determined by the hospital."
+        },
+        {
+          "title": "Results or follow-up",
+          "description": "Follow the hospital’s process for receiving results or requesting a follow-up. Extra visits are scheduled only after confirmation."
+        },
+        {
+          "title": "Departure",
+          "description": "Private transfer to the airport or station according to your confirmed schedule."
+        }
+      ]
+    },
+    {
       "title": "China's Golden Triangle",
       "days": "8 days / 7 nights",
       "route": "Beijing – Xi'an – Shanghai",
