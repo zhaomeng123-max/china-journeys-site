@@ -17,117 +17,117 @@
   "destinations": [
     {
       "name": "Xi'an",
-      "description": "Terracotta Warriors, ancient city walls and living Tang culture.",
+      "description": "Terracotta Warriors, ancient city walls and the legacy of the Silk Road.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Beijing",
-      "description": "Imperial landmarks, hutong life and the Great Wall.",
+      "description": "The Forbidden City, the Great Wall and the stories of imperial China.",
       "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Shanghai",
-      "description": "Historic lanes, contemporary culture and city energy.",
+      "description": "The Bund, historic neighborhoods and a lively modern city.",
       "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Chengdu",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Panda conservation, teahouse culture and the flavors of Sichuan.",
       "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Guilin & Yangshuo",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Li River scenery, limestone peaks and quiet countryside.",
       "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Zhangjiajie",
-      "description": "Mountain trails, sandstone pillars and dramatic scenery.",
+      "description": "Sandstone pillars, forest trails and vast mountain views.",
       "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Yunnan",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Old towns, highland lakes and rich regional cultures.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Chongqing",
-      "description": "Riverside viewpoints, layered streets and regional food.",
+      "description": "Riverside viewpoints, hillside streets and local hotpot.",
       "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Hangzhou",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "West Lake gardens, tea villages and classic waterside paths.",
       "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Huangshan",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Granite peaks, ancient pines and traditional mountain villages.",
       "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Guangzhou",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Lingnan architecture, Cantonese cuisine and Pearl River life.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Harbin",
-      "description": "Winter architecture, northern flavors and seasonal events.",
+      "description": "Winter architecture, northern food and seasonal snow experiences.",
       "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Tibet",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "High plateau landscapes, monasteries and Tibetan cultural heritage.",
       "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Suzhou",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Classical gardens, canals and the traditions of Jiangnan.",
       "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Fujian",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Tulou earth buildings, coastal islands and tea country.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Qinghai",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Open plateau scenery, Qinghai Lake and high-altitude landscapes.",
       "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Shenzhen",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Contemporary design, technology culture and a subtropical coastline.",
       "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Xiamen",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Island lanes, seaside walks and southern Fujian heritage.",
       "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Wuhan",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Yangtze River crossings, East Lake and landmark city history.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Changsha",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Yuelu Academy, Orange Isle and the bold flavors of Hunan.",
       "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Dalian",
-      "description": "Coastal walks, historic quarters and sea views.",
+      "description": "Coastal promenades, historic squares and sea views.",
       "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
     },
     {
       "name": "Qingdao",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Seaside neighborhoods, German-era architecture and local beer culture.",
       "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80"
     },
     {
       "name": "Luoyang",
-      "description": "Explore key sights, local culture and custom private routes.",
+      "description": "Longmen Grottoes, ancient capital history and peony gardens.",
       "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=900&q=80"
     }
   ],
@@ -628,73 +628,35 @@
   },
   "customMessage": "If the itineraries above do not suit you, tell us about a lesser-known place or special interest. We can design a private journey around it.",
   "pageTexts": {
-    "destinationsTitle": "Xi’an first. China at your pace.",
-    "destinationsSubtitle": "Start in our home city, then connect Xi’an with the places your group most wants to see.",
+    "destinationsTitle": "Find your next China destination",
+    "destinationsSubtitle": "From imperial landmarks to mountain landscapes and coastal cities, browse places by the experience you want.",
     "toursTitle": "Four ways to experience Xi’an",
     "toursSubtitle": "Begin with learning and discovery, then explore cultural wellness and medical check-up coordination.",
     "customTitle": "Build a China journey around your group.",
     "customIntro": "Choose places, learning themes and travel services. Our Xi’an team can shape them into one coherent route.",
-    "whyTitle": "Travel with Xi’an roots. Discover with open eyes.",
+    "whyTitle": "Built on Xi’an knowledge and group travel experience.",
     "contactTitle": "Tell us what your group wants to discover.",
     "customRequestTitle": "A different idea in mind?",
     "customRequestText": "Share a special interest, a lesser-known place or a learning goal. We will help you explore a route that fits."
   },
-  "trust": [
-    "Since 1989 — Xi’an travel experience",
-    "Study tours — Learning shaped around your group",
-    "One local team — Guides, transport and ground coordination",
-    "Made for your group — Schools, families and international guests"
-  ],
-  "featuredDestinations": [
-    {
-      "name": "Beijing",
-      "description": "Imperial landmarks, hutong life and the Great Wall.",
-      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=85"
-    },
-    {
-      "name": "Shanghai",
-      "description": "Historic lanes, contemporary culture and city energy.",
-      "image": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=85"
-    },
-    {
-      "name": "Zhangjiajie",
-      "description": "Mountain trails, sandstone pillars and dramatic scenery.",
-      "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=900&q=85"
-    },
-    {
-      "name": "Chongqing",
-      "description": "Riverside viewpoints, layered streets and regional food.",
-      "image": "https://images.unsplash.com/photo-1529921879218-f99546d03a5f?auto=format&fit=crop&w=900&q=85"
-    },
-    {
-      "name": "Harbin",
-      "description": "Winter architecture, northern flavors and seasonal events.",
-      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
-    },
-    {
-      "name": "Dalian",
-      "description": "Coastal walks, historic quarters and sea views.",
-      "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
-    }
-  ],
   "brandStory": {
-    "text": "Xi’an Overseas Travel Co., Ltd. was established in 1989 as part of Xi’an Tourism Group. Its Lingxiu Youth Journey Thematic Tourism Division was founded in 2021, focusing on international study tours for young people, inbound medical travel coordination and themed group travel in China. “Lingxiu” draws on the Chinese idiom 钟灵毓秀: a land graced by nature and nurtured with talent.",
+    "text": "Xi’an Overseas Travel Co., Ltd. is a travel company within Xi’an Tourism Group. Its Lingxiu Youth Journey Thematic Tourism Division serves overseas schools, young travelers and international groups. The name “Lingxiu” draws on 钟灵毓秀, a Chinese idiom evoking a land of natural beauty and exceptional people.",
     "points": [
       {
-        "title": "International study tours",
-        "description": "Learning journeys shaped around a group’s subject, age and goals."
+        "title": "Established in 1989",
+        "description": "Xi’an Overseas Travel Co., Ltd. has its roots in Xi’an."
       },
       {
-        "title": "Xi’an inbound ground services",
-        "description": "Local route planning, guide, transport, hotel and interpretation coordination."
+        "title": "Lingxiu division founded in 2021",
+        "description": "A dedicated team for international youth and themed travel."
       },
       {
-        "title": "Medical travel coordination",
-        "description": "Support for check-up and TCM culture enquiries, with services confirmed by the provider."
+        "title": "Licensed international travel agency",
+        "description": "Inbound, domestic and outbound travel operations."
       },
       {
-        "title": "Travel with local roots",
-        "description": "A Xi’an travel team with decades of experience welcoming groups to China."
+        "title": "Study tour qualification",
+        "description": "Approved study travel qualification from Xi’an’s education authorities."
       }
     ]
   },
